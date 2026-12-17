@@ -1,0 +1,29 @@
+{
+  "ran": false,
+  "result": "No live junk rate could be measured: the observation store is not in this checkout. On the synthetic 20-row demo the classifier flagged 4 (20%) - 1 test artifact, 1 marketing email, 1 notification, 1 low-content, from gmail 2, tests 1, chat 1 - but that is plumbing evidence, not the real rate.",
+  "data": "Worktree contents only: README.md, STATUS.md, two GitHub workflows and one Greg intake note; no brain.db, schema, or observation export. The analyzer was exercised on docs/prototypes/wo-20261217-488f1b30/demo-observations.jsonl (synthetic, 20 rows) and on a generated 600-row SQLite fixture in the tests, where the newest 500 rows were sampled.",
+  "not_run_because": "The live Brain.db observation store is absent from this checkout and the sandbox forbids reading outside the worktree, so there was no real observation data or database path to sample.",
+  "next": [
+    {
+      "task": "Run node docs/prototypes/wo-20261217-488f1b30/analyze.mjs --db <live brain.db> --table observations --limit 500 --json (or the same against an exported JSONL) and record the real junk rate and source breakdown.",
+      "why": "The analyzer is read-only and tested, but the live store is not in this checkout, so the actual figure the pitch needs does not exist yet.",
+      "obvious": true,
+      "repo": "duke-of-beans/Brain.db",
+      "needs_david": "Needs David's read-only access to the private Brain.db/KERNL observations or an export of the last 500 rows."
+    },
+    {
+      "task": "Wire createIngestionFilter into the ingestion path behind a default-off flag and log every would-be reject (id, category, reasons) instead of dropping it.",
+      "why": "The filter is standalone and currently unenabled, so shadow logging is the safest way to learn its false-positive rate on real traffic.",
+      "obvious": false,
+      "repo": "duke-of-beans/KERNL-private",
+      "needs_david": null
+    },
+    {
+      "task": "Tighten the marketing and notification rules against real flagged examples and add them as regression tests before enabling rejection.",
+      "why": "Rules tuned only on the two cited records will over- or under-match the wider mail and notification traffic.",
+      "obvious": false,
+      "repo": "duke-of-beans/Brain.db",
+      "needs_david": null
+    }
+  ]
+}
