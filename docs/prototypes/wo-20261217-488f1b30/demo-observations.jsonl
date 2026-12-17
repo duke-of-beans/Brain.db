@@ -1,0 +1,20 @@
+{"id":"demo-01","source":"tests","created_at":"2026-12-15T09:00:00Z","content":"Test observation from S3 verify"}
+{"id":"demo-02","source":"gmail","created_at":"2026-12-15T09:04:00Z","subject":"Your trade-in is waiting","content":"Riverside Motors has a limited-time financing offer. 20% off service this week. Unsubscribe here."}
+{"id":"demo-03","source":"gmail","created_at":"2026-12-15T09:08:00Z","content":"You have a new notification. This is an automated message from no-reply@example.com."}
+{"id":"demo-04","source":"chat","created_at":"2026-12-15T09:10:00Z","content":"ok"}
+{"id":"demo-05","source":"pattern-notes","created_at":"2026-12-15T10:00:00Z","content":"Greg connected the quiz scheduler's decay to the same activation value Drift uses."}
+{"id":"demo-06","source":"pattern-notes","created_at":"2026-12-15T10:12:00Z","content":"Retrieval strength fuses vector similarity, full-text match and semantic re-ranking through reciprocal rank fusion."}
+{"id":"demo-07","source":"pattern-notes","created_at":"2026-12-15T10:30:00Z","content":"Unused observations fade under an ACT-R-style model rather than persisting at equal weight."}
+{"id":"demo-08","source":"pattern-notes","created_at":"2026-12-15T10:45:00Z","content":"Graph edges connect related observations so recall can surface relevant neighbours, not only direct matches."}
+{"id":"demo-09","source":"pattern-notes","created_at":"2026-12-15T11:00:00Z","content":"David wants one brief he can rely on, which means the ingestion path has to keep noise out."}
+{"id":"demo-10","source":"pattern-notes","created_at":"2026-12-15T11:15:00Z","content":"Greg's pattern notes are a mix of real observations, test artifacts and forwarded marketing mail."}
+{"id":"demo-11","source":"pattern-notes","created_at":"2026-12-15T11:30:00Z","content":"The decay constant is still unverified because the private implementation is not in the companion repo."}
+{"id":"demo-12","source":"pattern-notes","created_at":"2026-12-15T11:45:00Z","content":"A pre-filter should log rejects first so false positives can be reviewed before anything is dropped."}
+{"id":"demo-13","source":"paper-notes","created_at":"2026-12-15T12:00:00Z","content":"ACT-R base-level activation sums recency-weighted past uses and is commonly written with a decay exponent near 0.5."}
+{"id":"demo-14","source":"paper-notes","created_at":"2026-12-15T12:20:00Z","content":"Reciprocal rank fusion is robust because it combines ranks rather than raw scores from each retrieval signal."}
+{"id":"demo-15","source":"paper-notes","created_at":"2026-12-15T12:40:00Z","content":"A memory store that never forgets degrades into noise just as quickly as one that forgets too much."}
+{"id":"demo-16","source":"pattern-notes","created_at":"2026-12-15T13:00:00Z","content":"The brief is generated from recent observations, so any junk in that window reaches the brief."}
+{"id":"demo-17","source":"pattern-notes","created_at":"2026-12-15T13:20:00Z","content":"Sources should be counted alongside the junk rate so the filter can target the noisiest channels."}
+{"id":"demo-18","source":"pattern-notes","created_at":"2026-12-15T13:40:00Z","content":"Sampling the last five hundred observations gives a stable enough window to compare over time."}
+{"id":"demo-19","source":"pattern-notes","created_at":"2026-12-15T14:00:00Z","content":"The filter must stay behind a flag until the measured false-positive rate is acceptable."}
+{"id":"demo-20","source":"pattern-notes","created_at":"2026-12-15T14:20:00Z","content":"David should see the actual junk rate and sources before deciding whether to enable rejection."}
